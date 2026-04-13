@@ -1,0 +1,20 @@
+<p>for-loop-exp works!</p>
+
+@for (item of users; track item) {
+    <h3>{{item}}</h3>
+}
+<hr>
+@for (student of students; track student; let id=$index) {
+    <h3>
+        <span>{{id}}</span> 
+       <span>{{student.name}}</span>        
+       <span>{{student.age}}</span> 
+       <span>{{student.email}}</span> 
+       <button (click)="getName(student.name)">Get Name</button> 
+    </h3>
+    <span>{{Name}}</span>
+}
+
+@for (item of man; track $index) {
+    <h3>{{item}}</h3>
+}

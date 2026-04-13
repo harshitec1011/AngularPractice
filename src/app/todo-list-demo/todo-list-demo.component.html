@@ -1,0 +1,20 @@
+<h2>Todo List</h2>
+<h3>{{task}} </h3>
+<h4>Task List: {{taskList}}</h4>
+
+
+<input type="text " placeholder="Enter your Todos" [(ngModel)]="task" > <button (click)="addTask()">Add Todos</button>
+
+@for (task of taskList; track task.id) {
+    <ul class="task-list">
+        <li>
+            {{task.id}}
+        </li>
+        <li>
+            {{task.task}}
+        </li>
+        <li><button (click)="deleteTask(task.id)">Delete</button></li>
+        
+        
+    </ul>
+}

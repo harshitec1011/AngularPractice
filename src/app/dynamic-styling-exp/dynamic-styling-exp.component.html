@@ -1,0 +1,6 @@
+<h3 [style.backgroundColor]="bgColor">This is Dynamic Styling Exp</h3>
+<h3 [style.backgroundColor]="bgColor" [style.fontSize.px]="fontSize">Font size using pixel</h3>
+<h3 [style.backgroundColor]="bgColor" [style.fontSize.pt]="fontSize">Font size using percentage</h3>
+<h3  [style.fontSize.px]="zoom? '20':'70'">Font size dynamic variable</h3>
+
+<button  (click)="toggleFont()" >Toggle font</button>

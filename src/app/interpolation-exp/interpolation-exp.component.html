@@ -1,0 +1,20 @@
+<h1 style="background-color: aquamarine;">{{title}}</h1>
+<p>{{name}}</p>
+<p>2 + 2 = {{ 2 + 33 }}</p>
+<p>40+20={{40+20}}</p>
+<p>UpperCase: {{name.toLowerCase()}}</p>
+<p>Binding to Component Properties :getfullname(): {{getfullname()}}</p>
+<img src="{{ imageUrl}}" height="40" alt="Angular Logo">
+<img src="assets/images/phone.jpeg" height="40" alt="Angular Logo">
+
+<img src="{{imageLink}}" height="60" alt="Image Link">
+
+
+<div *ngFor="let img of images"> 
+<img [src]="img" height="20" alt="">
+</div>
+
+<div class="image-container">
+  <img *ngFor="let img of images" height="20" [src]="img" alt="Image">
+</div>
+

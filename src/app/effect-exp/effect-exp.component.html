@@ -1,0 +1,15 @@
+<p>effect-exp works!</p>
+
+<h2 [style.backgroundColor]="displayHeading ? 'green' : 'transparent'">{{userName()}}</h2>
+@if (displayHeading) {
+    <h2 style="background-color: green;">Heading of the tutorial</h2>
+}@else {
+    <h2 style="background-color: red;">Heading of the tutorial</h2>
+}
+ <h2>{{count()}}</h2>
+
+
+
+<button (click)="userName.set('Sam')">Set new name on click</button>
+<button (click)="toggleColor()">change heading color</button>
+<button (click)="countValue()">count</button>

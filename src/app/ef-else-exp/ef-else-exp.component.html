@@ -1,0 +1,46 @@
+<p>If Else condition</p>
+
+@if(display){
+<div style="height: 100px; width: 100px; background-color: green;">
+</div>
+}
+<button (click)="hideDiv()">Hide div</button>
+<button (click)="showDiv()">Show div</button>
+<button (click)="toggleDiv()">Toggle div</button>
+<hr>
+@if(DivColor){
+    <div style="height: 100px; width: 100px; background-color: silver;">
+    </div>
+}
+    @else {
+        
+            <div style="height: 100px; width: 100px; background-color: gold;">
+            </div>
+    }
+    <button (click)="toggleDivColor()">{{DivColor?'show gold div':'show silver div'}}</button>
+    <hr>
+    <p>Else If condition</p>
+    <input type="text" placeholder="Enter the color" (input)="inputColor($event)">
+
+    @if(color==1){
+        <div style="height: 100px; width: 100px; background-color: silver;">
+        </div>
+    }
+        @else if(color==2){
+            
+                <div style="height: 100px; width: 100px; background-color: gold;">
+                </div>
+        }
+       @else if(color==3){
+            <div style="height: 100px; width: 100px; background-color: pink;">
+            </div>
+        }
+            @else {
+                
+                    <div style="height: 100px; width: 100px; background-color: burlywood;">
+                    </div>
+            }
+            <button (click)="changeColor(1)">silver</button>
+            <button (click)="changeColor(2)">gold</button>
+            <button (click)="changeColor(3)">pink</button>
+            <button (click)="changeColor(4)">burlywood</button>

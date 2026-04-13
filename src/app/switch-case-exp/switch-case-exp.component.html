@@ -1,0 +1,47 @@
+<p>switch-case-exp works!</p>
+<button (click)="switchColor('red')">red</button>
+<button (click)="switchColor('blue')">blue</button>
+<button (click)="switchColor('orange')">orange</button>
+<button (click)="switchColor('yellow')">yellow</button>
+<button (click)="switchColor('brown')">brown</button>
+<button (click)="switchColor('grey')">grey</button>
+<button (click)="switchColor('black')">black</button>
+<input type="text" placeholder="Input color" (input)="inputColor($event)">
+<br>
+
+<button (click)="viewColor('green')" >new </button>
+@switch (mycolor) {
+    @case ('blue') {
+        <div style="height: 20px; width: 20px; background-color:blue;">new one</div>
+    }
+     @case ('green') {
+        <div style="height: 20px; width: 20px; background-color:green;">new one</div>
+    }
+}
+
+
+
+@switch (color) {
+    @case ('red') {
+        <div style="height: 100px; width: 100px; background-color: red;">Switch Case Color Change</div>
+    }
+    @case ('blue') {
+        <div style="height: 100px; width: 100px; background-color: blue;">Switch Case Color Change</div>
+    }
+    @case ('orange') {
+        <div style="height: 100px; width: 100px; background-color: orange;">Switch Case Color Change</div>
+    }
+    @case ('yellow') {
+        <div style="height: 100px; width: 100px; background-color: yellow;">Switch Case Color Change</div>
+    }
+    @case ('brown') {
+        <div style="height: 100px; width: 100px; background-color: brown;">Switch Case Color Change</div>
+    }
+    @case ('grey') {
+        <div style="height: 100px; width: 100px; background-color: grey;">Switch Case Color Change</div>
+    }
+    @default {
+        <div style="height: 100px; width: 100px; background-color: gold;" >Switch Case Color Change</div>
+
+    }
+}

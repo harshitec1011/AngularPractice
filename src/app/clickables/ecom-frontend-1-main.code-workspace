@@ -1,0 +1,34 @@
+{
+	"folders": [
+		{
+			"path": "../../../../ecom-frontend-1-main/ecom-frontend-1-main"
+		},
+		{
+			"path": "../../../../myfrontapp"
+		},
+		{
+			"path": "../../../../ecom-frontend-2-main/ecom-frontend-2-main"
+		},
+		{
+			"path": "../../../../ecom-frontend-3-main/ecom-frontend-3-main"
+		},
+		{
+			"path": "../../../../ecom-frontend-4-main/ecom-frontend-4-main"
+		},
+		{
+			"path": "../../../../ecom-frontend-5-main/ecom-frontend-5-main"
+		},
+		{
+			"path": "../../../../ReactApp/reactapp"
+		},
+		{
+			"path": "../../../../Angular/AngularApp"
+		},
+		{
+			"path": "../../.."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "reactapp"
+	}
+}

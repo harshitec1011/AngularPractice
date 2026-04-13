@@ -1,0 +1,6 @@
+<p>two-way-binding works!</p>
+<input  type="text" placeholder="Enter the name" (input)="getValue($event)" >
+<h3>{{myValue}}</h3>
+
+<input [(ngModel)]="name" type="text" placeholder="Enter the name">
+<h3>{{name}}</h3>

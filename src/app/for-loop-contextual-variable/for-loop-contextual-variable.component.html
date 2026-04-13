@@ -1,0 +1,16 @@
+<p>for-loop-contextual-variable works!</p>
+@for (user of users; track user;let i=$index) {
+    @if ($first || $last || $even) {
+        <h3 style="background-color: aquamarine;">This is the {{i}} user. name: {{user}}</h3>  
+
+    }@else {
+        <h3>This is the {{i}} user. name: {{user}}</h3>  
+
+    }
+  
+}
+
+@empty(){ 
+        <h3>No record found</h3>
+}
+<!-- users=[]; is users is enpty in .html file @empty(){} is used to show mssg on screen -->

@@ -1,0 +1,29 @@
+<h1>Clicks</h1>
+<button (click)="handleClickEvent() " >handleClickEvent</button>
+<br/> 
+<button (click)="showMessage('message from showMessage')">Click here</button>
+<br/>
+<button (click)="logEvent($event)">log Event</button>
+<br/>
+<button (click)="toggleStatus()" [disabled]="isDisabled">toggle Status</button>
+<p> {{isDisabled?'Enabled':'Disabled'}}</p>
+
+<button (click)="counter()">Click Me</button>
+<p>count: {{count}}</p>
+
+<button (click)="counting() ">Counting</button>
+<p>{{countingValue}}</p>
+<br/>
+<div (click)="divClicked()" style="width:200px; height:100px; background-color:lightblue; text-align:center; line-height:100px;">
+   divClicked
+  </div>
+
+  <br/>
+  <button (dblclick)="doubleClicked()">Double Click</button>
+<br/>
+<div (click)="onDivClick()">
+    <button (click)="onButtonClick($event)">onButtonClick</button>
+  </div>
+  
+
+<a href="#" (click)="preventDefaultAction($event)">Go to example</a>

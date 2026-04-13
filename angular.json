@@ -35,6 +35,7 @@
               "src/assets"
             ],
             "styles": [
+              "src/theme.css",
               "src/styles.css"
             ],
             "scripts": [],
@@ -106,5 +107,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "b08d4688-7ae7-4191-84e7-a04f6d9e13bd"
   }
 }
